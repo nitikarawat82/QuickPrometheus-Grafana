@@ -152,7 +152,6 @@ node_memory_MemTotal_bytes - node_memory_MemAvailable_bytes
 
 Successfully deployed a Kubernetes monitoring stack using Prometheus and Grafana on AWS EC2.
 
-📖 For detailed step-by-step instructions and explanations, check out my Hashnode blog: Read the Complete Blog 🚀
+📖 **For detailed step-by-step instructions, check out my [Hashnode Blog](https://techwithnitika.hashnode.dev/quick-kubernetes-monitoring-setup-on-aws-ec2-using-kind-prometheus-grafana-and-helm).** 🚀
 
-https://techwithnitika.hashnode.dev/quick-kubernetes-monitoring-setup-on-aws-ec2-using-kind-prometheus-grafana-and-helm
 🚀 **Keep learning, keep building, and keep monitoring!** 📊🔥
