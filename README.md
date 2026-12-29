@@ -1,1 +1,1 @@
-# QuickPrometheus-Grafana
+# QuickPrometheus&Grafana
