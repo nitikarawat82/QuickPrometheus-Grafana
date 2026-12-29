@@ -16,6 +16,8 @@ Prometheus collects Kubernetes metrics, while Grafana visualizes CPU usage, memo
 - Storage: `30 GiB`
 - Allow SSH (Port 22).
 
+**💡 Don't have an AWS account? You can also use an AWS EC2 instance through KodeKloud's free playground to practice this setup.** 🚀
+
 ### 2. Clone Repository
 
 ```bash
