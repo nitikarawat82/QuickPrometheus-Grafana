@@ -21,7 +21,7 @@ Prometheus collects Kubernetes metrics, while Grafana visualizes CPU usage, memo
 ### 2. Clone Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/nitikarawat82/QuickPrometheus-Grafana)
 ```
 
 ### 3. Install Dependencies
